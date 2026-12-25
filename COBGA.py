@@ -1,8 +1,3 @@
-"""
-Created on Sat Feb  24 20:18:05 2019
-
-@author: Raneem
-"""
 import numpy
 import random
 import time
@@ -12,8 +7,6 @@ import math
 import matplotlib.pyplot as plt
 
 from solution import solution
-
-
 
 
 def crossoverPopulaton(population, scores, pop_size, crossoverProbability, keep, ProbParam):
